@@ -1,0 +1,389 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Prueba2\\PruebaIA2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|c:\\prueba2\\pruebaia2\\pruebaia2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|solutionrelative:pruebaia2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|c:\\prueba2\\pruebaia2\\pruebaia2\\dtos\\orderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|solutionrelative:pruebaia2\\dtos\\orderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|c:\\prueba2\\pruebaia2\\pruebaia2\\dtos\\orderresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|solutionrelative:pruebaia2\\dtos\\orderresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|c:\\prueba2\\pruebaia2\\pruebaia2\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|solutionrelative:pruebaia2\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|c:\\prueba2\\pruebaia2\\pruebaia2\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|solutionrelative:pruebaia2\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|c:\\prueba2\\pruebaia2\\pruebaia2\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|solutionrelative:pruebaia2\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|c:\\prueba2\\pruebaia2\\pruebaia2\\controllers\\invoicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|solutionrelative:pruebaia2\\controllers\\invoicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|c:\\prueba2\\pruebaia2\\pruebaia2\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|solutionrelative:pruebaia2\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|c:\\prueba2\\pruebaia2\\pruebaia2\\models\\orderline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|solutionrelative:pruebaia2\\models\\orderline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|c:\\prueba2\\pruebaia2\\pruebaia2\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|solutionrelative:pruebaia2\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|c:\\prueba2\\pruebaia2\\pruebaia2\\dtos\\cancelinvoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|solutionrelative:pruebaia2\\dtos\\cancelinvoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|c:\\prueba2\\pruebaia2\\pruebaia2\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|solutionrelative:pruebaia2\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|c:\\prueba2\\pruebaia2\\pruebaia2\\models\\inventorymove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|solutionrelative:pruebaia2\\models\\inventorymove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|c:\\prueba2\\pruebaia2\\pruebaia2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|solutionrelative:pruebaia2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|c:\\prueba2\\pruebaia2\\pruebaia2\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|solutionrelative:pruebaia2\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|c:\\prueba2\\pruebaia2\\pruebaia2\\models\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|solutionrelative:pruebaia2\\models\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|c:\\prueba2\\pruebaia2\\pruebaia2\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|solutionrelative:pruebaia2\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|c:\\prueba2\\pruebaia2\\pruebaia2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|solutionrelative:pruebaia2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|c:\\prueba2\\pruebaia2\\pruebaia2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090D2B6E-803F-4DB7-B64D-D0D3887C01A8}|PruebaIA2\\PruebaIA2.csproj|solutionrelative:pruebaia2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InvoicesController.cs",
+              "DocumentMoniker": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Controllers\\InvoicesController.cs",
+              "RelativeDocumentMoniker": "PruebaIA2\\Controllers\\InvoicesController.cs",
+              "ToolTip": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Controllers\\InvoicesController.cs",
+              "RelativeToolTip": "PruebaIA2\\Controllers\\InvoicesController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAGIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T16:30:23.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Models\\Invoice.cs",
+              "RelativeDocumentMoniker": "PruebaIA2\\Models\\Invoice.cs",
+              "ToolTip": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Models\\Invoice.cs",
+              "RelativeToolTip": "PruebaIA2\\Models\\Invoice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T16:29:05.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "PruebaIA2\\Models\\Customer.cs",
+              "ToolTip": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Models\\Customer.cs",
+              "RelativeToolTip": "PruebaIA2\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:56:27.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderResponse.cs",
+              "DocumentMoniker": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\DTOs\\OrderResponse.cs",
+              "RelativeDocumentMoniker": "PruebaIA2\\DTOs\\OrderResponse.cs",
+              "ToolTip": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\DTOs\\OrderResponse.cs",
+              "RelativeToolTip": "PruebaIA2\\DTOs\\OrderResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:34:52.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderRequest.cs",
+              "DocumentMoniker": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\DTOs\\OrderRequest.cs",
+              "RelativeDocumentMoniker": "PruebaIA2\\DTOs\\OrderRequest.cs",
+              "ToolTip": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\DTOs\\OrderRequest.cs",
+              "RelativeToolTip": "PruebaIA2\\DTOs\\OrderRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:33:33.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "PruebaIA2\\Models\\Order.cs",
+              "ToolTip": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Models\\Order.cs",
+              "RelativeToolTip": "PruebaIA2\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:31:36.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "PruebaIA2\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "PruebaIA2\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:01:16.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "PruebaIA2\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "PruebaIA2\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwFEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:35:22.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderLine.cs",
+              "DocumentMoniker": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Models\\OrderLine.cs",
+              "RelativeDocumentMoniker": "PruebaIA2\\Models\\OrderLine.cs",
+              "ToolTip": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Models\\OrderLine.cs",
+              "RelativeToolTip": "PruebaIA2\\Models\\OrderLine.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:32:46.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Program.cs",
+              "RelativeDocumentMoniker": "PruebaIA2\\Program.cs",
+              "ToolTip": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Program.cs",
+              "RelativeToolTip": "PruebaIA2\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAADQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:02:11.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "PruebaIA2\\Controllers\\ReportsController.cs",
+              "ToolTip": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "PruebaIA2\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T17:01:25.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "PruebaIA2\\Models\\Product.cs",
+              "ToolTip": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Models\\Product.cs",
+              "RelativeToolTip": "PruebaIA2\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:57:13.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CancelInvoiceDto.cs",
+              "DocumentMoniker": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\DTOs\\CancelInvoiceDto.cs",
+              "RelativeDocumentMoniker": "PruebaIA2\\DTOs\\CancelInvoiceDto.cs",
+              "ToolTip": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\DTOs\\CancelInvoiceDto.cs",
+              "RelativeToolTip": "PruebaIA2\\DTOs\\CancelInvoiceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T16:29:51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InventoryMove.cs",
+              "DocumentMoniker": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Models\\InventoryMove.cs",
+              "RelativeDocumentMoniker": "PruebaIA2\\Models\\InventoryMove.cs",
+              "ToolTip": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Models\\InventoryMove.cs",
+              "RelativeToolTip": "PruebaIA2\\Models\\InventoryMove.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T15:29:02.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "PruebaIA2\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "PruebaIA2\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAmwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T15:00:24.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Models\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "PruebaIA2\\Models\\OrderStatus.cs",
+              "ToolTip": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Models\\OrderStatus.cs",
+              "RelativeToolTip": "PruebaIA2\\Models\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:32:12.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "PruebaIA2\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "PruebaIA2\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwBUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:02:32.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\appsettings.json",
+              "RelativeDocumentMoniker": "PruebaIA2\\appsettings.json",
+              "ToolTip": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\appsettings.json",
+              "RelativeToolTip": "PruebaIA2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-06T14:03:09.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Models\\User.cs",
+              "RelativeDocumentMoniker": "PruebaIA2\\Models\\User.cs",
+              "ToolTip": "C:\\Prueba2\\PruebaIA2\\PruebaIA2\\Models\\User.cs",
+              "RelativeToolTip": "PruebaIA2\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:00:31.256Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1288,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
